@@ -1,0 +1,30 @@
+# Web Framework & ASGI Server
+fastapi
+uvicorn[standard]
+
+# Database & Migrations
+sqlalchemy>=2.0,<3.0
+alembic
+pymysql
+cryptography
+
+# Validation & Settings
+pydantic>=2.0,<3.0
+pydantic-settings>=2.0,<3.0
+python-dotenv
+email-validator
+
+# Authentication & Security
+python-jose[cryptography]
+passlib[argon2]
+python-multipart
+
+# Caching, Background Jobs & Scheduling
+redis
+celery
+apscheduler
+
+# HTTP Client & Testing
+httpx
+pytest
+pytest-asyncio
